@@ -1,0 +1,15 @@
+# xrp-ledger.toml
+# Metadata file for the TRUSTLESS token
+# Place this file at https://donkekleone.github.io/trustless-token-meta/xrp-ledger.toml
+
+[[CURRENCIES]]
+code = "TRLS"
+issuer = "r9NcytRxC1CX1vERGn9HGR2Bwbuo6tGX1h"
+name = "Trustless"
+desc = "A payment fails if trust breaks. We remove trust from the equation and replace it with code that holds all parties accountable. Honor through automation."
+icon = "https://donkekleone.github.io/trustless-token-meta/trls.png"
+
+[METADATA]
+website = "https://trustlesspayments.com"
+twitter = "https://x.com/TrustlessXRPL"
+github = "https://github.com/DonKekleone/trustless-token-meta"
