@@ -1,15 +1,19 @@
-# xrp-ledger.toml
-# Metadata file for the TRUSTLESS token
-# Place this file at https://donkekleone.github.io/trustless-token-meta/xrp-ledger.toml
+[METADATA]
+issuer = "r9NcytRxC1CX1vERGn9HGR2Bwbuo6tGX1h"
+created = "2025-10-03"
+updated = "2025-10-03"
 
 [[CURRENCIES]]
 code = "TRLS"
 issuer = "r9NcytRxC1CX1vERGn9HGR2Bwbuo6tGX1h"
-name = "Trustless"
-desc = "A payment fails if trust breaks. We remove trust from the equation and replace it with code that holds all parties accountable. Honor through automation."
-icon = "https://donkekleone.github.io/trustless-token-meta/trls.png"
+display_decimals = 6
+symbol = "🐸"
+description = "Trustless Payments — Honor through automation. TRLS removes trust from the equation and enforces fairness through code."
+conditions = "Fixed supply. Escrow bot fee reductions for NFT holders. Buy & burn mechanics."
+url = "https://donkekleone.github.io"
+icon = "https://donkekleone.github.io/ trls.png"
 
-[METADATA]
-website = "https://trustlesspayments.com"
-twitter = "https://x.com/TrustlessXRPL"
-github = "https://github.com/DonKekleone/trustless-token-meta"
+[ACCOUNTS]
+address = "r9NcytRxC1CX1vERGn9HGR2Bwbuo6tGX1h"
+role = "issuer"
+desc = "Primary issuer account for Trustless (TRLS)."
