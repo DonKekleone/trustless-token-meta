@@ -1,20 +1,20 @@
 # XRPL metadata for Trustless Payments
 
-[[ACCOUNTS]]
+[[ISSUERS]]
 address = "r9NcytRxC1CX1vERGn9HGR2Bwbuo6tGX1h"
 name = "Trustless Payments"
 domain = "trustlesspayments.io"
 desc = "Issuer account for Trustless Payments"
 
-[[CURRENCIES]]
-code = "TRLS"
+[[TOKENS]]
 issuer = "r9NcytRxC1CX1vERGn9HGR2Bwbuo6tGX1h"
+currency = "TRLS"
 name = "Trustless"
 desc = "TRLS powers the Trustless escrow system. Honor through automation."
-icon = "https://trustlesspayments.io/Assets/coin.png"
-decimals = 15
+icon_url = "https://trustlesspayments.io/Assets/coin.png"
+precision = 15
 
-[[METADATA]]
+[METADATA]
 website = "https://trustlesspayments.io"
 twitter = "https://x.com/TrustlessToads"
-github = "https://github.com/DonKekLeone/trustless-token-meta"
+github = "https://github.com/DonKekleone/trustless-token-meta"
