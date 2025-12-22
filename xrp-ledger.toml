@@ -1,19 +1,20 @@
-[METADATA]
-issuer = "r9NcytRxC1CX1vERGn9HGR2Bwbuo6tGX1h"
-created = "2025-10-03"
-updated = "2025-10-03"
+# XRPL metadata for Trustless Payments
+
+[[ACCOUNTS]]
+address = "r9NcytRxC1CX1vERGn9HGR2Bwbuo6tGX1h"
+name = "Trustless Payments"
+domain = "trustlesspayments.io"
+desc = "Issuer account for Trustless Payments"
 
 [[CURRENCIES]]
 code = "TRLS"
 issuer = "r9NcytRxC1CX1vERGn9HGR2Bwbuo6tGX1h"
-display_decimals = 6
-symbol = "🐸"
-description = "Trustless Payments — Honor through automation. TRLS removes trust from the equation and enforces fairness through code."
-conditions = "Fixed supply. Escrow bot fee reductions for NFT holders. Buy & burn mechanics."
-url = "https://donkekleone.github.io"
-icon = "https://donkekleone.github.io/ trls.png"
+name = "Trustless"
+desc = "TRLS powers the Trustless escrow system. Honor through automation."
+icon = "https://trustlesspayments.io/Assets/coin.png"
+decimals = 15
 
-[ACCOUNTS]
-address = "r9NcytRxC1CX1vERGn9HGR2Bwbuo6tGX1h"
-role = "issuer"
-desc = "Primary issuer account for Trustless (TRLS)."
+[[METADATA]]
+website = "https://trustlesspayments.io"
+twitter = "https://x.com/TrustlessToads"
+github = "https://github.com/DonKekLeone/trustless-token-meta"
